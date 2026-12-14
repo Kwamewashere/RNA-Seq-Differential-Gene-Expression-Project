@@ -1,6 +1,10 @@
 # ==========================================================================
 # RNA-Seq Differential gene expression project: 
 
+# Project uses experimental data on MCT8 deficiency,brain microvascular endothelial cells (BMECs) 
+# and Neural cells from the EBI's Expression Atlas. The project also follows along
+# a online tutorial on RNA sequencing and changes some parameters to better align with
+# the project's aims.
 
 
 # ==========================================================================
